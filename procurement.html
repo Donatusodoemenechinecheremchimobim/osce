@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procurement | Oil Drop Chemical Ltd</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">Oil Drop Chemical Ltd</a>
+        <div class="mobile-toggle">☰</div>
+        <div class="nav-links">
+            <a href="about.html">About</a>
+            <a href="trust.html">Why Us</a>
+            <a href="products.html">Products</a>
+            <a href="industries.html">Industries</a>
+            <a href="infrastructure.html">Infrastructure</a>
+            <a href="procurement.html" style="color: var(--accent);">Procurement</a>
+        </div>
+    </nav>
+
+    <header class="hero hero-procure section">
+        <div class="hero-content reveal">
+            <h1 class="headline">Procurement Request</h1>
+            <p class="core-statement">Initialize your procurement cycle. Submit your technical and commercial requirements for immediate sourcing evaluation and logistics planning.</p>
+        </div>
+    </header>
+
+    <section class="section bg-light" style="padding-top: 6rem;">
+        <div class="container grid-2 reveal">
+            
+            <div class="procurement-box" style="margin: 0; max-width: 100%; border-top: 5px solid var(--accent);">
+                <h3 style="font-size: 2.2rem; margin-bottom: 1rem; color: var(--text-main);">Request a Technical Quote</h3>
+                <p style="color: var(--text-muted); margin-bottom: 2rem;">Our coordination desk will evaluate for availability, suitability, and supply feasibility within 24 hours.</p>
+                
+                <form class="procurement-form">
+                    <input type="text" placeholder="Registered Company Name" required>
+                    <input type="text" placeholder="Authorized Contact Person" required>
+                    <input type="email" placeholder="Official Corporate Email" required>
+                    <input type="tel" placeholder="Direct Phone Number" required>
+                    <input type="text" placeholder="Product / Material Required (Include CAS # if known)" style="grid-column: span 2;" required>
+                    <input type="text" placeholder="Primary Industrial Application" style="grid-column: span 2;">
+                    <input type="text" placeholder="Estimated Volume (e.g., MT, Liters, IBC Totes)">
+                    <input type="text" placeholder="Required Delivery Timeline">
+                    <input type="text" placeholder="Final Delivery Location (Port or Facility)" style="grid-column: span 2;">
+                    <textarea placeholder="Additional Technical Specifications, Purity Grades, or Custom Packaging Requirements..." rows="5" style="grid-column: span 2; resize: vertical;"></textarea>
+                    <button type="submit" class="btn btn-dark" style="padding: 1.5rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 800;">Submit Procurement Request</button>
+                </form>
+            </div>
+
+            <div class="reveal-stagger" style="padding: 2rem;">
+                <h3 class="section-title" style="font-size: 2.5rem; margin-bottom: 2rem; border: none; padding: 0;">Sourcing Protocol</h3>
+                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem; line-height: 1.8;">
+                    Upon submission, your request enters our structured procurement cycle to guarantee product authenticity and rapid deployment:
+                </p>
+                <ul style="list-style: none; line-height: 2.5; font-size: 1.1rem; margin-bottom: 3rem;">
+                    <li style="border-bottom: 1px solid #ccc;"><strong style="color:var(--text-main);">01. Technical Review:</strong> Matching specs to manufacturer capabilities.</li>
+                    <li style="border-bottom: 1px solid #ccc;"><strong style="color:var(--text-main);">02. Direct Liaison:</strong> Bypassing middle-market delays.</li>
+                    <li style="border-bottom: 1px solid #ccc;"><strong style="color:var(--text-main);">03. Vetting:</strong> Strict batch quality and origin assessment.</li>
+                    <li style="border-bottom: 1px solid #ccc;"><strong style="color:var(--text-main);">04. Quotation:</strong> Transparent commercial processing.</li>
+                    <li><strong style="color:var(--text-main);">05. Logistics Setup:</strong> Freight and import management planning.</li>
+                </ul>
+                
+                <div class="card" style="padding: 2rem; border-left: 4px solid var(--accent); background: #fff;">
+                    <h4 style="color: var(--text-main); margin-bottom: 1rem;">Direct Operations Desks</h4>
+                    <p style="margin-bottom: 0.5rem; color: var(--text-muted);"><strong>Email:</strong> procurement@oildrop.com</p>
+                    <p style="margin-bottom: 0.5rem; color: var(--text-muted);"><strong>Houston Liaison:</strong> +1 800 555 0199</p>
+                    <p style="color: var(--text-muted);"><strong>Nigeria Distribution:</strong> +234 800 000 0000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Oil Drop Chemical Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

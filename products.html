@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog | Oil Drop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <nav class="navbar">
+        <div class="mobile-toggle" id="mobile-toggle">☰</div>
+        <a href="index.html" class="nav-logo">OILDROP.</a>
+        <div class="nav-links" id="nav-links">
+            <div class="close-menu" id="close-menu">✕</div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="trust.html">Why Us</a>
+            <div class="dropdown">
+                <a href="products.html" class="dropdown-toggle" style="color: var(--accent);">Products ▾</a>
+                <div class="dropdown-menu">
+                    <a href="products-water.html">Water Treatment</a>
+                    <a href="products-filtration.html">Filtration Media</a>
+                    <a href="products-oilgas.html">O&G Chemicals</a>
+                    <a href="products-maintenance.html">Industrial Maintenance</a>
+                </div>
+            </div>
+            <a href="industries.html">Industries</a>
+            <a href="infrastructure.html">Infrastructure</a>
+            <a href="procurement.html">Procurement</a>
+        </div>
+    </nav>
+
+    <header class="hero section" style="background: #050505;">
+        <div class="hero-content reveal">
+            <p style="text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 1rem; font-weight: 800;">Catalog Directory</p>
+            <h1 class="headline">Chemical Asset Database.</h1>
+            <p class="core-statement">Select a material category below to access raw product classifications, chemical parameters, and form factors. No marketing. Just specifications.</p>
+        </div>
+    </header>
+
+    <section class="section bg-light">
+        <div class="container reveal">
+            <div class="grid-2">
+                <a href="products-water.html" class="card reveal-stagger" style="text-decoration: none; display: block; border-left: 5px solid var(--accent);">
+                    <h4 style="font-size: 2rem; color: var(--text-main); margin-bottom: 1rem;">01. Water Treatment</h4>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">Coagulants, Flocculants, pH Control, Oxidation Chemicals.</p>
+                    <p style="margin-top: 2rem; color: var(--text-main); font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Access Data Register →</p>
+                </a>
+                
+                <a href="products-filtration.html" class="card reveal-stagger" style="text-decoration: none; display: block; border-left: 5px solid var(--text-main);">
+                    <h4 style="font-size: 2rem; color: var(--text-main); margin-bottom: 1rem;">02. Filtration Materials</h4>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">Desiccants, Adsorbents, Heavy Filtration Media, Moisture Control.</p>
+                    <p style="margin-top: 2rem; color: var(--text-main); font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Access Data Register →</p>
+                </a>
+
+                <a href="products-oilgas.html" class="card reveal-stagger" style="text-decoration: none; display: block; border-left: 5px solid var(--text-main);">
+                    <h4 style="font-size: 2rem; color: var(--text-main); margin-bottom: 1rem;">03. O&G Process Chemicals</h4>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">Gas Dehydration, Moisture Removal Systems, Process Additives.</p>
+                    <p style="margin-top: 2rem; color: var(--text-main); font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Access Data Register →</p>
+                </a>
+
+                <a href="products-maintenance.html" class="card reveal-stagger" style="text-decoration: none; display: block; border-left: 5px solid var(--accent);">
+                    <h4 style="font-size: 2rem; color: var(--text-main); margin-bottom: 1rem;">04. Industrial Maintenance</h4>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">Heavy Cleaning Agents, System Flushes, Process Support Formulations.</p>
+                    <p style="margin-top: 2rem; color: var(--text-main); font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Access Data Register →</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Oil Drop Chemical Ltd.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

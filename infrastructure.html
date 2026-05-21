@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infrastructure | Oil Drop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <nav class="navbar">
+        <div class="mobile-toggle" id="mobile-toggle">☰</div>
+        <a href="index.html" class="nav-logo">OILDROP.</a>
+        <div class="nav-links" id="nav-links">
+            <div class="close-menu" id="close-menu">✕</div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="trust.html">Why Us</a>
+            <div class="dropdown">
+                <a href="products.html" class="dropdown-toggle">Products ▾</a>
+                <div class="dropdown-menu">
+                    <a href="products.html">Water Treatment</a>
+                </div>
+            </div>
+            <a href="industries.html">Industries</a>
+            <a href="infrastructure.html" style="color: var(--accent);">Infrastructure</a>
+            <a href="procurement.html">Procurement</a>
+        </div>
+    </nav>
+
+    <header class="hero section" style="background: url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat fixed;">
+        <div class="hero-content reveal">
+            <h1 class="headline">Global Architecture.</h1>
+            <p class="core-statement">Our supply chain is a synchronized machine. We operate parallel hubs to ensure sourcing, processing, and delivery happen simultaneously, without hesitation.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container reveal">
+            <h3 class="section-title">The Dual-Node Network</h3>
+            <p style="font-size: 1.3rem; max-width: 900px; margin-bottom: 5rem; color: var(--text-muted); line-height: 1.8;">
+                By separating client servicing from international sourcing, we cut out intermediaries, drastically reduce sourcing friction, and deliver exact chemical profiles to your operational doorstep via a heavily fortified logistical pipeline.
+            </p>
+
+            <div class="grid-2">
+                <div class="card reveal-stagger" style="background: #0a0a0a; color: #fff; padding: 4rem; border-top: 6px solid var(--accent);">
+                    <h4 style="font-size: 2.5rem; color: var(--accent);">NODE 01: Houston, USA</h4>
+                    <p style="text-transform: uppercase; letter-spacing: 2px; color: #aaa; margin-bottom: 2rem;">International Procurement Liaison</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #ddd; margin-bottom: 2rem;">
+                        Located in the energy capital of the world. This node acts as our primary offensive line, securing the highest-grade raw materials directly from the manufacturers who synthesize them.
+                    </p>
+                    <ul style="list-style: square; padding-left: 1.5rem; color: #fff; line-height: 2;">
+                        <li>Direct manufacturer negotiation and audits</li>
+                        <li>Global freight routing & customs preparation</li>
+                        <li>Commercial quotation processing</li>
+                    </ul>
+                </div>
+
+                <div class="card bg-light reveal-stagger" style="padding: 4rem; border-top: 6px solid var(--text-main);">
+                    <h4 style="font-size: 2.5rem; color: var(--text-main);">NODE 02: Port Harcourt, NG</h4>
+                    <p style="text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); margin-bottom: 2rem;">Continental Distribution Hub</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 2rem;">
+                        Serving as the primary distribution hub for industrial Africa. This node manages the physical intake of massive shipments, secure warehousing, and rapid last-mile deployment to critical infrastructure.
+                    </p>
+                    <ul style="list-style: square; padding-left: 1.5rem; color: var(--text-main); line-height: 2;">
+                        <li>Secure IBC and Heavy Drum warehousing</li>
+                        <li>Regional client servicing and sales</li>
+                        <li>Dangerous Goods (DG) fleet coordination</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container reveal">
+            <h3 class="section-title">Physical & Data Infrastructure</h3>
+            <div class="grid-3">
+                <div class="card reveal-stagger">
+                    <h4 style="font-size: 1.5rem; margin-bottom: 1rem;">Hazmat Storage Protocols</h4>
+                    <p style="color: var(--text-muted); line-height: 1.8;">Our distribution hubs utilize climate-controlled, reinforced containment zones engineered specifically for corrosive, volatile, and highly reactive process chemicals.</p>
+                </div>
+                <div class="card reveal-stagger">
+                    <h4 style="font-size: 1.5rem; margin-bottom: 1rem;">Telemetry & Tracking</h4>
+                    <p style="color: var(--text-muted); line-height: 1.8;">We don't guess arrival times. Shipments are tracked via advanced maritime and land-based telemetry, providing clients with precise ETA windows to sync with facility maintenance.</p>
+                </div>
+                <div class="card reveal-stagger">
+                    <h4 style="font-size: 1.5rem; margin-bottom: 1rem;">Packaging Rigidity</h4>
+                    <p style="color: var(--text-muted); line-height: 1.8;">Materials are supplied in ISO-certified IBC totes, steel/poly drums, bulk bags, or specialized pressurized containers tailored to the exact chemical properties of the cargo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Oil Drop Chemical Ltd.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
